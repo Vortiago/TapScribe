@@ -191,7 +191,7 @@ parakeet-mlx = [
     # relocates them would silently regress every batch transcribe to
     # needing ffmpeg on PATH. Bump the cap deliberately after auditing
     # the upstream changelog.
-    "parakeet-mlx>=0.5,<0.6; sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "parakeet-mlx>=0.5,<0.9; sys_platform == 'darwin' and platform_machine == 'arm64'",
 ]
 
 # --- Moonshine (Useful Sensors / Moonshine AI) — live-only, see PRD #120 ----
